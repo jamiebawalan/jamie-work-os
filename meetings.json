@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-27T06:19:37.864Z",
+  "last_updated": "2026-12-08T08:18:27.602Z",
   "meetings": [
     {
       "id": "gr1781160435231",
@@ -2168,6 +2168,14 @@
       "summary": "Jamie and Tom van Oertzen aligned on the Phase 1 scope for the TPB engagement: focus on digital/influencer quick wins to drive tourist arrivals and a high-level vision for the TPB of the future, setting up a Phase 2 on full go-to-market strategy and operating model transformation. Key analytical workstreams identified include source country analysis, benchmarking Vietnam/Thailand/Indonesia digital strategies, visa benchmarking, seat vacancy assessment, and customer research on traveller planning behaviour and destination choice. Tom will join CTMs on a regular cadence and plans to visit Manila in the first week of March, with a potential meeting with the CEO of Palawan. Open questions include how to best fill empty airline seats (demand-side digital activation vs. seat subsidisation vs. lottery mechanics), which influencer platforms and profiles best reach target segments, and what structural/policy barriers are suppressing foreign investment in Philippine tourism infrastructure.",
       "processed": false,
       "added_at": 1795760377118
+    },
+    {
+      "id": "gr1796717905662",
+      "title": "Leanest survey model and resource plan with Aditi",
+      "date": "2026-12-08T08:01:14.445Z",
+      "summary": "Jamie and Aditi aligned on a lean delivery model capped at ~$75k total (cash + time charges), with ~$40–45k in cash and ~$35k in time charges, plus potential SI co-investment of $20–25k on time charges only. Scope reductions include cutting FGDs entirely, reducing to one Southeast Asia market, limiting UK/US to 5–7 respondents each, dropping a separate USA read, and replacing full RVS with a light-touch 15–20 interview follow-up alongside the $32k quant survey. Aditi will participate in an advisory capacity only at 25% capacity over four weeks, with the case team consultant leading and using AI tools throughout. Key open questions: exact SI co-investment amount (Jamie to confirm with Seq), and survey file overlap (pending client sharing files). Vendor confidence is confirmed for Middle East and Germany; other markets are best-effort only.",
+      "processed": false,
+      "added_at": 1796717905662
     }
   ]
 }
